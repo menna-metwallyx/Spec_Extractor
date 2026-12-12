@@ -78,25 +78,3 @@ Set these in the SETTINGS block (or with the CLI flags above):
 3. Runs each extractor (document no., articles, revision) with a primary method and fallbacks.
 4. Builds a **pandas** DataFrame, removes duplicates and flags rows that need review.
 5. Writes to Excel and formats it with **openpyxl**.
-
-## Project structure
-
-```
-spec-extractor/
-├── spec_extractor.py      # command-line script
-├── spec_extractor.ipynb   # notebook version
-├── requirements.txt
-├── .gitignore             # keeps PDFs and Excel outputs out of the repo
-└── README.md
-```
-
-## Notes and limits
-
-- Only page 1 is read for document number, articles and revisions, so the layout must match the standard spec template.
-- Scanned (image-only) PDFs have no text layer and will come back as `UNKNOWN`. Run OCR on them first.
-- Only `FS…` article codes are collected. Change `FS_PATTERN` to capture other prefixes.
-- Spec PDFs and the generated Excel are internal documents. `.gitignore` excludes `*.pdf` and `*.xlsx` so they are never committed.
-
-## Tech stack
-
-Python · pdfplumber · pandas · openpyxl · tqdm
