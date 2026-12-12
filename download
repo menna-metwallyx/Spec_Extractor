@@ -1,0 +1,11 @@
+# input PDFs and outputs (company documents - keep them out of git)
+pdfs/
+*.pdf
+*.xlsx
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
