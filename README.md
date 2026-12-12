@@ -37,39 +37,6 @@ pip install -r requirements.txt
 
 Requires Python 3.9+.
 
-## Usage
-
-### Command line
-
-```bash
-# default: reads ./pdfs, writes ./Specs_Tracker.xlsx
-python spec_extractor.py
-
-# custom folders
-python spec_extractor.py -s "C:\path\to\BOM" -o "C:\path\to\Specs_Tracker.xlsx"
-
-# one row per article code
-python spec_extractor.py --separate-rows
-
-# also extract Pieces/Pallet
-python spec_extractor.py --pieces
-```
-
-### Jupyter notebook
-
-Open `spec_extractor.ipynb`, set `SOURCE_FOLDER` and `OUTPUT_FILE` in the SETTINGS block, then run all cells.
-
-## Options
-
-Set these in the SETTINGS block (or with the CLI flags above):
-
-| Setting | Default | Meaning |
-|---|---|---|
-| `SOURCE_FOLDER` | `./pdfs` | Folder scanned recursively for `.pdf` files |
-| `OUTPUT_FILE` | `./Specs_Tracker.xlsx` | Output workbook |
-| `ARTICLE_MODE` | `"same_cell"` | `"same_cell"` = one row per PDF; `"separate_rows"` = one row per FS code |
-| `ARTICLE_SEPARATOR` | `"\n"` | Separator between codes in the same cell |
-| `INCLUDE_PIECES_PER_PALLET` | `False` | Add the Piece/Pallet columns |
 
 ## How it works
 
